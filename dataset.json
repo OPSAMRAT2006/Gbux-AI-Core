@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": 1,
+      "intent": "how_do_i_teach_gbux",
+      "inputs": [
+        "how do i teach gbux",
+        "how can i correct you",
+        "how do i train you"
+      ],
+      "responses": [
+        "Reply to my last message with \"I meant\" and a question I know. For example, try \"I meant what is Python\"."
+      ],
+      "language": "en",
+      "category": "chat"
+    },
+    {
+      "id": 2,
+      "intent": "how_do_i_save_words",
+      "inputs": [
+        "how do i save words",
+        "how does the word bank work",
+        "how to add words"
+      ],
+      "responses": [
+        "Mention me with \"save words\" followed by a short phrase. Use \"my words\" to check your totals."
+      ],
+      "language": "en",
+      "category": "chat"
+    },
+    {
+      "id": 3,
+      "intent": "how_do_i_clear_my_words",
+      "inputs": [
+        "how do i clear my words",
+        "how to delete my vocabulary"
+      ],
+      "responses": [
+        "Mention me with \"forget my words\" to clear your word bank in this server."
+      ],
+      "language": "en",
+      "category": "chat"
+    },
+    {
+      "id": 4,
+      "intent": "how_do_i_reset_my_corrections",
+      "inputs": [
+        "how do i reset my corrections",
+        "how do i clear my matches"
+      ],
+      "responses": [
+        "Mention me with \"forget my matches\" to remove your saved corrections here."
+      ],
+      "language": "en",
+      "category": "chat"
+    },
+    {
+      "id": 5,
+      "intent": "what_is_a_hat_trick",
+      "inputs": [
+        "what is a hat trick",
+        "what is a hat-trick",
+        "what does hat trick mean"
+      ],
+      "responses": [
+        "A player scores a hat-trick by scoring three goals in one match."
+      ],
+      "language": "en",
+      "category": "football"
+    },
+    {
+      "id": 6,
+      "intent": "what_is_a_clean_sheet",
+      "inputs": [
+        "what is a clean sheet",
+        "what does clean sheet mean"
+      ],
+      "responses": [
+        "A team keeps a clean sheet when it finishes the match without conceding a goal."
+      ],
+      "language": "en",
+      "category": "football"
+    },
+    {
+      "id": 7,
+      "intent": "what_is_a_brace",
+      "inputs": [
+        "what is a brace",
+        "what does a brace mean in football"
+      ],
+      "responses": [
+        "A brace means one player scored twice in the same match."
+      ],
+      "language": "en",
+      "category": "football"
+    },
+    {
+      "id": 8,
+      "intent": "what_is_goal_difference",
+      "inputs": [
+        "what is goal difference",
+        "how is goal difference calculated"
+      ],
+      "responses": [
+        "Subtract goals conceded from goals scored. Score 18 and concede 11 and your goal difference is +7."
+      ],
+      "language": "en",
+      "category": "football"
+    },
+    {
+      "id": 9,
+      "intent": "what_is_a_derby",
+      "inputs": [
+        "what is a derby",
+        "what is a local derby"
+      ],
+      "responses": [
+        "A local derby is a match between nearby rivals, like East Bengal and Mohun Bagan."
+      ],
+      "language": "en",
+      "category": "football"
+    },
+    {
+      "id": 10,
+      "intent": "what_is_a_nutmeg",
+      "inputs": [
+        "what is a nutmeg",
+        "what is a panna"
+      ],
+      "responses": [
+        "A nutmeg is when you play the ball through an opponent's legs."
+      ],
+      "language": "en",
+      "category": "football"
+    },
+    {
+      "id": 11,
+      "intent": "what_does_ovr_mean",
+      "inputs": [
+        "what does ovr mean",
+        "what is ovr"
+      ],
+      "responses": [
+        "OVR means overall rating. It gives a quick summary of a player's ability in a game."
+      ],
+      "language": "en",
+      "category": "football"
+    },
+    {
+      "id": 12,
+      "intent": "kya_haal_hai",
+      "inputs": [
+        "kya haal hai",
+        "kaisa hai bhai",
+        "sab badhiya"
+      ],
+      "responses": [
+        "Badhiya bhai! Tu bata, aaj kya chal raha hai?"
+      ],
+      "language": "hi-Latn",
+      "category": "casual"
+    },
+    {
+      "id": 13,
+      "intent": "kya_kar_raha_hai",
+      "inputs": [
+        "kya kar raha hai",
+        "kya kar rha hai",
+        "kya kar rahe ho"
+      ],
+      "responses": [
+        "Bas tere message ka reply kar raha hoon. Tu kya kar raha hai?"
+      ],
+      "language": "hi-Latn",
+      "category": "casual"
+    },
+    {
+      "id": 14,
+      "intent": "ki_korchis",
+      "inputs": [
+        "ki korchis",
+        "ki korcho",
+        "ki korchish"
+      ],
+      "responses": [
+        "Tor sathe kotha bolchi! Tui ki korchis?"
+      ],
+      "language": "bn-Latn",
+      "category": "casual"
+    },
+    {
+      "id": 15,
+      "intent": "kemon_achis",
+      "inputs": [
+        "kemon achis",
+        "kemon acho",
+        "ki obostha"
+      ],
+      "responses": [
+        "Bhalo achi! Tor din kemon jacche?"
+      ],
+      "language": "bn-Latn",
+      "category": "casual"
+    },
+    {
+      "id": 16,
+      "intent": "what_is_github",
+      "inputs": [
+        "what is github",
+        "explain github"
+      ],
+      "responses": [
+        "GitHub hosts Git repositories so people can share code, review changes and track versions."
+      ],
+      "language": "en",
+      "category": "tech"
+    },
+    {
+      "id": 17,
+      "intent": "what_is_a_cache",
+      "inputs": [
+        "what is a cache",
+        "explain caching"
+      ],
+      "responses": [
+        "A cache keeps a nearby copy of data so an app can reuse it without downloading it every time."
+      ],
+      "language": "en",
+      "category": "tech"
+    },
+    {
+      "id": 18,
+      "intent": "what_is_sqlite",
+      "inputs": [
+        "what is sqlite",
+        "explain sqlite"
+      ],
+      "responses": [
+        "SQLite is a database engine that can keep tables and indexes in a single file."
+      ],
+      "language": "en",
+      "category": "tech"
+    },
+    {
+      "id": 19,
+      "intent": "what_is_an_api",
+      "inputs": [
+        "what is an api",
+        "explain api"
+      ],
+      "responses": [
+        "An API defines how programs request information or actions from each other."
+      ],
+      "language": "en",
+      "category": "tech"
+    },
+    {
+      "id": 20,
+      "intent": "what_is_json",
+      "inputs": [
+        "what is json",
+        "explain json"
+      ],
+      "responses": [
+        "JSON is a text format for sharing data using objects, arrays and simple values."
+      ],
+      "language": "en",
+      "category": "tech"
+    }
+  ]
+}
